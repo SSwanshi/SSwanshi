@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 3rd-year undergraduate student at IIIT Sri City, Chittoor<br><br>💻 Passionate about building full-stack web applications that solve real-world problems<br><br>⚛️ Skilled in modern web technologies like React, Next.js, and Node.js<br><br>🧩 Focused on writing clean, scalable, and maintainable code<br><br>🚀 Actively exploring new tech trends and industry best practices<br><br>📊 Regularly practicing Data Structures & Algorithms (DSA) to strengthen problem-solving skills<br><br>🤝 Enjoy contributing to meaningful and impactful projects<br><br>🌱 Constantly learning and striving to grow as a better developer every day
+🎓 4th-year undergraduate student at IIIT Sri City, Chittoor<br><br>💻 Passionate about building full-stack web applications that solve real-world problems<br><br>⚛️ Skilled in modern web technologies like React, Next.js, and Node.js<br><br>🧩 Focused on writing clean, scalable, and maintainable code<br><br>🚀 Actively exploring new tech trends and industry best practices<br><br>📊 Regularly practicing Data Structures & Algorithms (DSA) to strengthen problem-solving skills<br><br>🤝 Enjoy contributing to meaningful and impactful projects<br><br>🌱 Constantly learning and striving to grow as a better developer every day
 
 
 ## 🌐 Socials:
